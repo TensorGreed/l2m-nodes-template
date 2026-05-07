@@ -1,0 +1,45 @@
+{
+  "name": "l2m-nodes-template",
+  "version": "0.1.0",
+  "description": "Scaffold for an L2M community-node package. Rename, replace the sample adapter with your own, publish to npm.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run lint && npm test && npm run build"
+  },
+  "l2m": {
+    "kind": "community-node-package",
+    "apiVersion": 1
+  },
+  "keywords": [
+    "l2m",
+    "ai-orchestrator",
+    "l2m-nodes",
+    "agent",
+    "mcp"
+  ],
+  "author": "Your Name <you@example.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/your-org/l2m-nodes-template",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-org/l2m-nodes-template.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.0.0"
+  }
+}
